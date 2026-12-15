@@ -1,0 +1,80 @@
+/* HALCYON 2.0 — Dual-Theme Editorial & Dark Cinema Tokens */
+
+:root {
+  /* Light Studio Canvas (Home & Orbital Entry) */
+  --bg-canvas: #F6F4EF;
+  --bg-surface: #FFFFFF;
+  --bg-stone: #ECE8DF;
+  --bg-stone-deep: #E2DDD2;
+  --bg-dark: #0B0B0D;
+  --bg-dark-elevated: #16161A;
+
+  --ink-primary: #141312;
+  --ink-secondary: #56524C;
+  --ink-muted: #7F7970;
+  --ink-on-dark: #F5F3EE;
+  --ink-on-dark-muted: #9E9990;
+
+  --border-hairline: rgba(20, 19, 18, 0.11);
+  --border-strong: rgba(20, 19, 18, 0.24);
+  --border-on-dark: rgba(245, 243, 238, 0.14);
+
+  /* Frosted Glass Pill Bar (Light mode) */
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(20, 19, 18, 0.12);
+  --glass-shadow: 0 10px 30px rgba(18, 17, 16, 0.08);
+  --glass-hover: rgba(20, 19, 18, 0.07);
+  --glass-dropdown: rgba(255, 255, 255, 0.94);
+
+  /* Accent & Status */
+  --accent: #9E362E;
+  --accent-amber: #D89E4A;
+  --status-live: #3EA671;
+  --status-progress: #D49B3E;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+  --font-sans: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-h1: clamp(2rem, 3.8vw, 3.2rem);
+  --text-h2: clamp(1.45rem, 2.5vw, 2.15rem);
+  --text-body: 0.96rem;
+  --text-xs: 0.75rem;
+
+  --container-max: 1360px;
+  --gutter: clamp(1.25rem, 4vw, 3.2rem);
+  --section-space: clamp(4rem, 7.5vw, 7rem);
+  --radius-xs: 3px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 380ms;
+  --dur-slow: 620ms;
+}
+
+/* Dark Cinema Showcase Mode (Works Archive & Project Details) */
+body[data-theme="dark"] {
+  --bg-canvas: #0B0B0D;
+  --bg-surface: #141418;
+  --bg-stone: #1C1C22;
+  --bg-stone-deep: #25252D;
+
+  --ink-primary: #F5F3EE;
+  --ink-secondary: #B9B4AA;
+  --ink-muted: #88837B;
+
+  --border-hairline: rgba(245, 243, 238, 0.12);
+  --border-strong: rgba(245, 243, 238, 0.28);
+
+  --glass-bg: rgba(22, 22, 28, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --glass-shadow: 0 14px 38px rgba(0, 0, 0, 0.48);
+  --glass-hover: rgba(255, 255, 255, 0.12);
+  --glass-dropdown: rgba(18, 18, 24, 0.94);
+
+  --accent: #E07A68;
+}

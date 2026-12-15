@@ -1,0 +1,102 @@
+{
+  "brand": "HALCYON",
+  "title": "张思渝 · HALCYON — 个人作品集 2026",
+  "edition": "个人作品集 · 2026",
+  "owner": {
+    "name": "张思渝",
+    "englishName": "Siyu Zhang",
+    "handle": "HALCYON",
+    "tagline": "兼具国际传播内容生产、AIGC 多模态创作、视觉设计与 Vibe Coding 落地能力的复合型内容创作者。",
+    "taglineEn": "International Communication · AIGC Multimodal · Visual Design · Vibe Coding",
+    "education": "北京语言大学 · 新闻学（国际传播实验班）本科大二在读",
+    "location": "Base 北京",
+    "bio": "北京语言大学新闻学（国际传播实验班）本科大二在读，CET-4 550 分，主修新闻学理论（94）、媒介研究导论（93）、传播学理论（90），获 2025–2026 学年校级单项奖学金。聚焦国际传播内容生产、AIGC 多模态影像、AI 产品原型与视觉设计交叉领域，具备从选题策划、深度采写到审美落地与工具开发的全链路交付能力。",
+    "email": "2952328813@qq.com",
+    "wechat": "Ocean_moonlightSY",
+    "github": "https://github.com/huongeaw1chinh2639-sys",
+    "douyin": "笑死鱼 Fourfishh（LeviAuyan1225）",
+    "xiaohongshu": "波粒鲨（MaimimimiWula_）",
+    "gzhName": "波粒二象鲨",
+    "gzhQr": "./assets/projects/editorial-wechat/wechat-gzh-qr.jpg",
+    "gzhSampleUrl": "https://mp.weixin.qq.com/s/1YPNMkFCBbgWSn5yKC0l9w",
+    "portraitBlossom": "./assets/profile/portrait-blossom.jpg",
+    "portraitId": "./assets/profile/portrait-id.jpg",
+    "pdfUrl": "./assets/HALCYON_Creative_Portfolio_2026.pdf",
+    "pdfFilename": "HALCYON_Creative_Portfolio_2026.pdf"
+  },
+  "capabilities": [
+    {
+      "index": "01",
+      "title": "AIGC 多模态生态与 Agent 工作流",
+      "en": "AIGC Workflow & Agent Orchestration",
+      "summary": "深度使用 ChatGPT / Codex 进行选题调研、结构化 Prompt 迭代、Skill 与 Agent 编排；熟悉 MiniMax（海螺）音视频生态、Gemini、Claude、DeepSeek、可灵、Seedream 及基础大模型 API 调试，具备关键帧控制、人物一致性修正与多模态交付经验。",
+      "tools": ["MiniMax 音视频生态", "Skill / Agent 编排", "Prompt 工程", "Gemini / Seedream / 可灵"]
+    },
+    {
+      "index": "02",
+      "title": "视觉设计、摄影后期与 3D 建模",
+      "en": "Visual Design, Retouching & 3D Modeling",
+      "summary": "可独立使用 Photoshop 与 Lightroom 完成实拍调色、光影校正与构图优化，熟练使用 Canva、秀米进行图文与视觉排版；具备 Blender 基础 3D 建模与产品多视图设计能力，作品涵盖银行卡面设计（入围）、防艾科普条漫（京津冀二等奖）及实体模型概念设计。",
+      "tools": ["Blender 3D", "Photoshop", "Lightroom", "Canva / 秀米排版"]
+    },
+    {
+      "index": "03",
+      "title": "AI 产品原型与 Vibe Coding 落地",
+      "en": "AI Prototyping & Vibe Coding",
+      "summary": "具备 AI 产品需求定义、UI/UX 页面审美、前后端工程落地与 GitHub 协作经验；借助 Vibe Coding 独立上线交互式 AI 美术馆《入画·生活画廊》（Seedream 4.0 + Cloudflare R2），并完成本地知识工具 AI 学习盒子（评测通过率 100%）及桌面助手小可开发验收。",
+      "tools": ["Vibe Coding", "UI / UX 设计", "Three.js / Python", "Cloudflare Worker / R2"]
+    },
+    {
+      "index": "04",
+      "title": "视频编导、深度采写与社媒运营",
+      "en": "Direction, Editorial Writing & Social Ops",
+      "summary": "可独立完成短视频编导策划、执行分镜脚本、现场统筹与剪映专业版剪辑（《隔墙的第八拍》获学院视频大赛二等奖）；兼具深度人物特稿与公众号原创写作功底，独立运营抖音「笑死鱼 Fourfishh」（获赞 1.4 万+、单条最高播放 3.4 万+）及小红书「波粒鲨」（单篇互动率超 20%）。",
+      "tools": ["编导与执行分镜", "剪映专业版", "深度采写与文案", "社媒运营与复盘"]
+    }
+  ],
+  "categories": [
+    {
+      "id": "ai-interactive",
+      "number": "01",
+      "zh": "AI 交互与产品",
+      "name": "AI & Interactive",
+      "description": "已上线及可运行的交互式网站、本地知识工具与桌面小应用。"
+    },
+    {
+      "id": "aigc-film",
+      "number": "02",
+      "zh": "AIGC 影像与漫画",
+      "name": "AIGC Film, Music & Comics",
+      "description": "AIGC 动画短片、短剧首帧工作流、多风格影像练习、AI 音乐与获奖科普条漫。"
+    },
+    {
+      "id": "visual-product",
+      "number": "03",
+      "zh": "视觉与产品设计",
+      "name": "Visual & Product Design",
+      "description": "圣诞木制拼装玩具多视图、校园银行卡双版设计、动静态拼贴与海报封面。"
+    },
+    {
+      "id": "video-film",
+      "number": "04",
+      "zh": "视频创作",
+      "name": "Video & Film",
+      "description": "跨文化竞赛短视频、校园微电影与独立全流程个人影像。"
+    },
+    {
+      "id": "content-scripts",
+      "number": "05",
+      "zh": "内容与脚本",
+      "name": "Writing, Scripts & Social Ops",
+      "description": "原创深度文字与文案、按时间整理的分镜脚本表格、自媒体运营与视觉排版。"
+    },
+    {
+      "id": "experiments",
+      "number": "06",
+      "zh": "摄影档案",
+      "name": "Photography Archive",
+      "description": "日常实拍精选与独立 Photoshop / Lightroom 后期调色档案。"
+    }
+  ],
+  "cosBaseUrl": ""
+}

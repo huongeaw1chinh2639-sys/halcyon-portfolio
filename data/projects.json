@@ -1,0 +1,1593 @@
+[
+  {
+    "id": "memory-repair-shop",
+    "index": "01",
+    "title": "记忆修理铺",
+    "subtitle": "「微光瞬间」主题 AIGC 动画短片（正在制作中）",
+    "year": "2026.12",
+    "category": "aigc-film",
+    "tier": "selected",
+    "status": "in-progress",
+    "statusLabel": "进行中",
+    "featured": true,
+    "featuredOrder": 1,
+    "layoutSpan": "wide",
+    "cover": "./assets/projects/memory-repair-shop/hero-paper-shop.jpg",
+    "heroCaption": "奇幻世界设定 · 手工纸雕记忆修理铺",
+    "summary": "一部关于青春成长的 AIGC 动画短片：有些记忆看着碎了，其实正是它们陪我们走到今天。前三幕 29 张关键帧和提示词已定稿，正在做动态视频和配音后期。",
+    "background": "女主在雨天看到比赛落选、揉掉被老师红笔批注的设计稿，纸团滚进水坑后，她掉进了深蓝暖黄的手工纸雕世界——「记忆修理铺」。她想忘掉这段难堪的经历，但修理师帮她重新打开记忆瓶，里面藏着的其实是深夜教室里同伴递来热饮的温暖瞬间。",
+    "role": "总策划、编剧分镜、双风格视觉设定、AI 关键帧与视频提示词制作",
+    "process": "先做短片风格测试确定可控性，再把故事拆成 29 个镜头，锁定 4 张角色与店铺设定图，逐镜出图并整理成 MiniMax（海螺）和 Gemini 的视频提示词和配音表。",
+    "outcome": "已完成剧本、角色/场景设定、前三幕全部 29 张关键帧和 S01 测试镜头；动态视频、配音音效和第四幕正在推进中。",
+    "tools": [
+      "MiniMax 生态",
+      "Gemini 图像/视频",
+      "分镜提示词"
+    ],
+    "exhibitType": "memory-repair-shop",
+    "testVideo": {
+      "title": "S01 · 雨中校园动态测试片段",
+      "poster": "./assets/projects/aigc-motion/poster-s01-test.jpg",
+      "videoUrl": "./assets/media/memory-shop-s01-test.mp4",
+      "note": "现实世界第一镜的动态生成测试效果，点击可直接播放。"
+    },
+    "dualWorlds": [
+      {
+        "id": "reality",
+        "label": "现实世界 · 彩铅水彩 3D",
+        "palette": [
+          "#7B8B99",
+          "#B6C4CE",
+          "#D9D6CE",
+          "#9A3C35"
+        ],
+        "description": "冷灰和雾蓝色调，低饱和度，用来画下雨的校园、公告栏、红批设计稿和深夜教室。",
+        "images": [
+          {
+            "src": "./assets/projects/memory-repair-shop/char-r1-reality-girl.jpg",
+            "caption": "R1 · 现实世界女主设定"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s01.jpg",
+            "caption": "S01 · 雨中校园"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s04.jpg",
+            "caption": "S04 · 红批设计稿"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s22.jpg",
+            "caption": "S22 · 深夜教室"
+          }
+        ]
+      },
+      {
+        "id": "fantasy",
+        "label": "奇幻世界 · 手工纸雕",
+        "palette": [
+          "#192A4A",
+          "#F4EAD5",
+          "#E8AE4C",
+          "#4E6A73"
+        ],
+        "description": "深蓝、奶油白配暖黄灯光，用多层纸张和折痕纹理做出温暖的定格动画感。",
+        "images": [
+          {
+            "src": "./assets/projects/memory-repair-shop/hero-paper-shop.jpg",
+            "caption": "R4 · 纸雕记忆修理铺外观"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/hero-paper-girl.jpg",
+            "caption": "R2 · 纸雕女主设定"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/hero-paper-master.jpg",
+            "caption": "R3 · 修理铺老板设定"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act2-s12.jpg",
+            "caption": "S12 · 瓶中世界"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "stage": "01 · 剧本与分镜",
+        "detail": "完成三幕故事和 29 个镜头的分镜表",
+        "state": "done"
+      },
+      {
+        "stage": "02 · 角色与场景设定",
+        "detail": "定稿现实和纸雕两套画风，锁定 4 张设定图和三视图",
+        "state": "done"
+      },
+      {
+        "stage": "03 · 前三幕关键帧",
+        "detail": "S01–S28 全部 29 张 16:9 画面定稿",
+        "state": "done"
+      },
+      {
+        "stage": "04 · 视频提示词 V2",
+        "detail": "整理好海螺与 Gemini 提示词和配音文字表",
+        "state": "done"
+      },
+      {
+        "stage": "05 · 视频生成与配音",
+        "detail": "正在逐段生成动态画面、录配音和配乐",
+        "state": "in-progress"
+      },
+      {
+        "stage": "06 · 剪辑与成片",
+        "detail": "第四幕收尾和成片导出（页面已留好成片位置）",
+        "state": "pending"
+      }
+    ],
+    "acts": [
+      {
+        "id": "act1",
+        "title": "第一幕 · 雨中落选与坠入倒影（S01–S08B）",
+        "shots": [
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s01.jpg",
+            "caption": "S01 · 雨中校园"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s02.jpg",
+            "caption": "S02 · 公告栏前"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s03.jpg",
+            "caption": "S03 · 获奖名单"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s04.jpg",
+            "caption": "S04 · 红批设计稿"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s05.jpg",
+            "caption": "S05 · 揉皱设计稿"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s06.jpg",
+            "caption": "S06 · 纸团滚入积水"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s07.jpg",
+            "caption": "S07 · 水中的修理铺"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s08a.jpg",
+            "caption": "S08A · 正面仰拍触水"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act1-s08b.jpg",
+            "caption": "S08B · 坠入纸艺世界"
+          }
+        ]
+      },
+      {
+        "id": "act2",
+        "title": "第二幕 · 推开纸艺修理铺的门（S09–S15）",
+        "shots": [
+          {
+            "src": "./assets/projects/memory-repair-shop/act2-s09.jpg",
+            "caption": "S09 · 落在纸艺小巷"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act2-s10.jpg",
+            "caption": "S10 · 记忆修理铺"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act2-s11.jpg",
+            "caption": "S11 · 推门铃响"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act2-s12.jpg",
+            "caption": "S12 · 瓶中世界"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act2-s13.jpg",
+            "caption": "S13 · 修理师抬眼"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act2-s14.jpg",
+            "caption": "S14 · 裂纹里的记忆瓶"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act2-s15.jpg",
+            "caption": "S15 · 我想忘掉一件事"
+          }
+        ]
+      },
+      {
+        "id": "act3",
+        "title": "第三幕 · 裂缝里的微光重现（S16–S28）",
+        "shots": [
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s16.jpg",
+            "caption": "S16 · 修理师旋转记忆瓶"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s17.jpg",
+            "caption": "S17 · 瓶内浮现红色批注"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s18.jpg",
+            "caption": "S18 · 老师批注 3D 基准"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s19.jpg",
+            "caption": "S19 · 老师落笔"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s20.jpg",
+            "caption": "S20 · 红色批注化为丝线"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s21.jpg",
+            "caption": "S21 · 瓶中的深夜书桌"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s22.jpg",
+            "caption": "S22 · 深夜教室 3D 基准"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s23.jpg",
+            "caption": "S23 · 同伴递来热饮"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s24.jpg",
+            "caption": "S24 · 热气化作暖黄小灯"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s25.jpg",
+            "caption": "S25 · 记忆瓶中屏幕亮起"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s26.jpg",
+            "caption": "S26 · 女主起身分享作品"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s27.jpg",
+            "caption": "S27 · 同伴相视而笑"
+          },
+          {
+            "src": "./assets/projects/memory-repair-shop/act3-s28.jpg",
+            "caption": "S28 · 两段记忆在瓶中重叠"
+          }
+        ]
+      }
+    ],
+    "extraSheets": [
+      {
+        "src": "./assets/projects/memory-repair-shop/char-r1-reality-girl.jpg",
+        "caption": "角色设定 01 · 现实世界女主三视图与表情设定（彩铅水彩 3D）"
+      },
+      {
+        "src": "./assets/projects/memory-repair-shop/char-r5-reality-friend.jpg",
+        "caption": "角色设定 02 · 现实世界同伴三视图与表情设定（彩铅水彩 3D）"
+      },
+      {
+        "src": "./assets/projects/memory-repair-shop/hero-paper-girl.jpg",
+        "caption": "角色设定 03 · 奇幻世界纸雕女主三视图与表情设定（手工纸雕）"
+      },
+      {
+        "src": "./assets/projects/memory-repair-shop/hero-paper-master.jpg",
+        "caption": "角色设定 04 · 记忆修理铺老板三视图与表情设定（手工纸雕）"
+      }
+    ],
+    "videoSlotNote": "最终成片导出后直接上传替换，页面已预留好播放位置。"
+  },
+  {
+    "id": "ruhua-gallery",
+    "index": "02",
+    "title": "入画 · 私人美术馆",
+    "subtitle": "上传生活照匹配世界名画，AI 重绘并放进 360° 线上展厅",
+    "year": "2026.12",
+    "category": "ai-interactive",
+    "tier": "selected",
+    "status": "live",
+    "statusLabel": "已上线 v17",
+    "featured": true,
+    "featuredOrder": 2,
+    "layoutSpan": "tall",
+    "cover": "./assets/projects/ruhua-gallery/ui-p1.jpg",
+    "heroCaption": "入画首页视觉定稿：让生活，成为一幅画",
+    "summary": "一个把日常照片变成名画的线上小美术馆：传一张生活照，系统会从 45 幅世界名画里匹配最搭的色调，用 Seedream 4.0 重绘后挂进 360° 展厅，还能双画对照和保存。",
+    "background": "平时随手拍的晚霞、街角和静物，其实常和古典油画的色彩很像。我想做个轻松有仪式感的小网站，不只是套滤镜，而是先帮照片找到色彩相近的名画，再挂进属于自己的展厅里。",
+    "role": "产品创意、6 版页面 UI 视觉定稿、功能交互规划与线上测试验收",
+    "process": "先定下暖白拱门画廊的界面风格，整理了 45 幅大都会博物馆等公共领域名画和展签；接好浏览器本地配色预览和火山方舟 Seedream 4.0 重绘接口，加上 R2 公共展墙和限额保护，一路改到了第 17 版。",
+    "outcome": "已公开发布到 v17，360° 展厅、选画对照、保存下载和真实 AI 重绘流程都已跑通。",
+    "tools": [
+      "Three.js 360° 展厅",
+      "Cloudflare Worker / R2",
+      "Seedream 4.0",
+      "UI 设计"
+    ],
+    "liveUrl": "https://life-in-frame-gallery.fizzy-panda-9198.chatgpt.site/",
+    "repoUrl": "https://github.com/huongeaw1chinh2639-sys/ruhua-gallery",
+    "passcodeNote": "网站里的「AI 重绘」调用的是我个人绑定的火山方舟 Seedream 4.0 额度，为了防止陌生人刷爆次数，特意加了「试用口令」和每日限额保护（每个 IP 每天 3 次、全站每天 20 次）。不输口令也可以免费逛 360° 展厅、看 45 幅名画馆藏，以及使用「本机配色预览」；如果想亲自体验真实 AI 重绘，可以直接联系我拿测试口令。",
+    "exhibitType": "ruhua-gallery",
+    "uiGallery": [
+      {
+        "src": "./assets/projects/ruhua-gallery/ui-p1.jpg",
+        "caption": "UI 01 · 首页拱门入口"
+      },
+      {
+        "src": "./assets/projects/ruhua-gallery/ui-p2.jpg",
+        "caption": "UI 02 · 名画馆藏浏览"
+      },
+      {
+        "src": "./assets/projects/ruhua-gallery/ui-p3.jpg",
+        "caption": "UI 03 · 照片上传与配色匹配"
+      },
+      {
+        "src": "./assets/projects/ruhua-gallery/ui-p4.jpg",
+        "caption": "UI 04 · AI 重绘与对照"
+      },
+      {
+        "src": "./assets/projects/ruhua-gallery/ui-p5.jpg",
+        "caption": "UI 05 · 360° 虚拟展厅"
+      },
+      {
+        "src": "./assets/projects/ruhua-gallery/ui-p6p7.jpg",
+        "caption": "UI 06 · 展签与档案详情"
+      }
+    ],
+    "comparisons": [
+      {
+        "title": "生活习作 × 保罗·塞尚《苹果与报春花盆栽静物》",
+        "resultSrc": "./assets/projects/ruhua-gallery/work-01-cezanne-ai.jpg",
+        "refSrc": "./assets/projects/ruhua-gallery/ref-01-cezanne.jpg",
+        "note": "Seedream 4.0 实测展墙成品"
+      },
+      {
+        "title": "生活习作 × 透纳《威尼斯，圣母安康教堂门廊远眺》",
+        "resultSrc": "./assets/projects/ruhua-gallery/work-02-turner-ai.jpg",
+        "refSrc": "./assets/projects/ruhua-gallery/ref-02-turner.jpg",
+        "note": "Seedream 4.0 实测展墙成品"
+      }
+    ],
+    "studies": [
+      {
+        "src": "./assets/projects/ruhua-gallery/study-01.jpg",
+        "caption": "生活习作 01"
+      },
+      {
+        "src": "./assets/projects/ruhua-gallery/study-02.jpg",
+        "caption": "生活习作 02"
+      },
+      {
+        "src": "./assets/projects/ruhua-gallery/study-03.jpg",
+        "caption": "生活习作 03"
+      },
+      {
+        "src": "./assets/projects/ruhua-gallery/study-04.jpg",
+        "caption": "生活习作 04"
+      }
+    ]
+  },
+  {
+    "id": "winter-post-toy",
+    "index": "03",
+    "title": "冬夜来信 · Winter Post",
+    "subtitle": "圣诞主题木制拼装玩具概念与七视图设计",
+    "year": "2026.12",
+    "category": "visual-product",
+    "tier": "selected",
+    "status": "completed",
+    "statusLabel": "七视图定稿",
+    "featured": true,
+    "featuredOrder": 3,
+    "layoutSpan": "tall",
+    "cover": "./assets/projects/winter-post-toy/view-01-front.jpg",
+    "heroCaption": "WINTER POST · 正面视图",
+    "summary": "一款双层圣诞邮局木制拼装玩具设计：小信封从红色邮筒顺着透明管道升到二楼暖灯分拣室，旁边有猫咪邮差、雪花时钟、双鹿雪橇和绕树转圈的小火车。",
+    "background": "想做一件有故事感的桌面拼装玩具。复古棕木做骨架，奶油白墙面配暖黄灯光，再用松绿和旧红点缀节日细节。整套设计把“信件怎么寄出去”做成了看得见的联动机关。",
+    "role": "产品创意、空间与配色定调、十轮外观与细节修改、结构接口评审",
+    "process": "从楼层高低比例开始，前后改了 10 个版本，细化了透明运信管、双鹿雪橇、小雪人、栏杆和底面电池音箱盖板，同步出了 3D 模型和 1:1 榫槽试片图。",
+    "outcome": "完成正、左、右、背、顶、底和 3/4 透视共七个标准视角的产品图，以及配套的榫槽接口参考图。",
+    "tools": [
+      "Blender 3D",
+      "AIGC 外观精修",
+      "产品多视图",
+      "榫槽结构图"
+    ],
+    "exhibitType": "multi-view",
+    "palette": [
+      "#5E3522",
+      "#F5E9D3",
+      "#2F5036",
+      "#A72C26",
+      "#E5B454"
+    ],
+    "views": [
+      {
+        "id": "front",
+        "label": "正面",
+        "src": "./assets/projects/winter-post-toy/view-01-front.jpg",
+        "note": "主立面：雪花时钟、猫咪邮差窗口、透明运信管、双鹿雪橇和 WINTER POST 铭牌。"
+      },
+      {
+        "id": "perspective",
+        "label": "3/4 透视",
+        "src": "./assets/projects/winter-post-toy/view-04-perspective.jpg",
+        "note": "整体立体效果：积雪屋顶、二楼空间和绕树小火车。"
+      },
+      {
+        "id": "left",
+        "label": "左侧面",
+        "src": "./assets/projects/winter-post-toy/view-02-left.jpg",
+        "note": "红色邮筒、运信管转角和小雪人围栏。"
+      },
+      {
+        "id": "right",
+        "label": "右侧面",
+        "src": "./assets/projects/winter-post-toy/view-05-right.jpg",
+        "note": "多层木片圣诞树、发光底座和暖色侧窗。"
+      },
+      {
+        "id": "back",
+        "label": "背面",
+        "src": "./assets/projects/winter-post-toy/view-03-back.jpg",
+        "note": "背面检修盖板与电源接口位置。"
+      },
+      {
+        "id": "top",
+        "label": "顶面俯视",
+        "src": "./assets/projects/winter-post-toy/view-06-top.jpg",
+        "note": "从上方看屋顶雪层、前院动线和圣诞树分布。"
+      },
+      {
+        "id": "bottom",
+        "label": "底面结构",
+        "src": "./assets/projects/winter-post-toy/view-07-bottom.jpg",
+        "note": "防滑木脚垫、电池仓和音箱检修盖。"
+      }
+    ],
+    "sheets": [
+      {
+        "src": "./assets/projects/winter-post-toy/sheet-main-4views.jpg",
+        "caption": "四视图总览（正 / 左 / 背 / 3/4 透视）"
+      },
+      {
+        "src": "./assets/projects/winter-post-toy/sheet-extra-3views.jpg",
+        "caption": "补充三视图（右 / 顶 / 底）"
+      },
+      {
+        "src": "./assets/projects/winter-post-toy/tech-01-interface.jpg",
+        "caption": "纸板接口方案图"
+      },
+      {
+        "src": "./assets/projects/winter-post-toy/tech-02-joinery.jpg",
+        "caption": "1:1 榫槽试片图"
+      }
+    ]
+  },
+  {
+    "id": "campus-bank-card",
+    "index": "04",
+    "title": "校园银行卡双版视觉设计",
+    "subtitle": "中国工商银行 × 北京语言大学专属卡面（浅色插画版 / 深色典藏版）",
+    "year": "2026.10",
+    "category": "visual-product",
+    "tier": "selected",
+    "status": "completed",
+    "statusLabel": "双版本定稿",
+    "featured": true,
+    "featuredOrder": 4,
+    "layoutSpan": "wide",
+    "cover": "./assets/projects/campus-bank-card/card-light-edition.jpg",
+    "heroCaption": "浅色插画版 · 春日校园与多语问候",
+    "summary": "为工行 × 北语“卡绘青春”比赛做的两套完全不同气质的卡面：浅色版是明朗亲和的春日校园插画与十国问候，深色版《语汇之门》走墨绿烫金与几何文字方格的克制路线。",
+    "background": "不想做成普通学校建筑照片直贴的样子。围绕北语“小联合国”的多语种特色，在 85.60 × 53.98 mm 的小卡片里分别探索了青春插画和沉稳礼仪两种方向。",
+    "role": "独立调研校史与品牌规范、9 轮改稿、两套卡面定稿与设计说明撰写",
+    "process": "推翻了早期地球仪和大字母堆砌的旧稿，一边打磨春日晴空、主楼、吉祥物和十种语言“你好”的浅色插画版，一边用校徽方格和经纬线做出墨绿香槟金的《语汇之门》深色版。",
+    "outcome": "两套方案均导出 300 dpi 以上印刷级大图，附带完整 500 字参赛设计说明。",
+    "tools": [
+      "AIGC 辅助生图",
+      "Photoshop / 矢量校准",
+      "品牌版式"
+    ],
+    "exhibitType": "version-switcher",
+    "versions": [
+      {
+        "id": "light",
+        "label": "浅色插画版 · 《春日语境》",
+        "tagline": "晴空花影 · 主楼地标 · 十国语言问候",
+        "src": "./assets/projects/campus-bank-card/card-light-edition.jpg",
+        "palette": [
+          "#3A9CE8",
+          "#EBF4FC",
+          "#F3B6C6",
+          "#58A662",
+          "#D9B36C"
+        ],
+        "description": "面向学生群体更轻快活泼的一版：翻开的书页托起春天繁花中的主楼和交流中的同学，天空经纬线上自然排开十种语言的“你好”与白鸽，底部点出校训「德行言语，敦睦天下」。"
+      },
+      {
+        "id": "dark",
+        "label": "深色典藏版 · 《语汇之门》",
+        "tagline": "墨绿烫金 · 几何校门 · 多语文字方格",
+        "src": "./assets/projects/campus-bank-card/card-dark-edition.jpg",
+        "palette": [
+          "#053B30",
+          "#0C6B55",
+          "#24A582",
+          "#E8CF8E"
+        ],
+        "description": "从北语校徽的方格盾形与地球经纬网提取结构，把主楼挑檐提炼成几何交流之门；汉、梵、俄、韩、英、希腊、日、阿八种文字嵌在深浅翡翠方格里，香槟金线条做出烫金质感。"
+      }
+    ]
+  },
+  {
+    "id": "huian-aigc-music",
+    "index": "05",
+    "title": "惠安女主题 AIGC 原创音乐",
+    "subtitle": "围绕「石头 · 纸鹤 · 海潮」独立创作的三首惠安女主题 AIGC 原声",
+    "year": "2026.08–11",
+    "category": "aigc-film",
+    "tier": "selected",
+    "status": "completed",
+    "statusLabel": "3 首原创可听",
+    "featured": true,
+    "featuredOrder": 5,
+    "layoutSpan": "half",
+    "cover": "./assets/projects/huian-aigc-music/huian-zhangqiong.jpg",
+    "heroCaption": "惠安女主题 AIGC 原创音乐（对应田野采写灵感）",
+    "summary": "基于惠安田野采写灵感独立创作的三首 AIGC 原创音乐，围绕「石头、纸鹤、海潮」三条意象线索展开，对应闽南海边女性的劳作质感、自我抉择与开阔心境（同主题人物特稿《头巾之外》收录于「内容与脚本」板块）。",
+    "background": "在采写惠安女人物故事的过程中，我尝试用声音延续地域文化表达，独立策划并生成三首风格统一、情绪递进的 AIGC 主题配乐。",
+    "role": "独立完成音乐主题策划、意象结构设计、AIGC 音频生成与多轮筛选",
+    "process": "围绕花岗岩劳作节奏、折千纸鹤的克制呼吸与海岸潮声三个情绪段落，分别编写提示词并迭代生成三首完整单曲。",
+    "outcome": "完成 3 首完整 MP3 主题音乐（页面支持直接切换试听）。",
+    "tools": [
+      "AIGC 音乐生成",
+      "声音策划",
+      "跨媒介叙事"
+    ],
+    "exhibitType": "audio-showcase",
+    "tracks": [
+      {
+        "num": "01",
+        "title": "Folding the Stone",
+        "zhTitle": "折石成纹",
+        "src": "./assets/media/Folding_the_Stone.mp3",
+        "note": "对应海边花岗岩和日常劳作的厚重节奏。"
+      },
+      {
+        "num": "02",
+        "title": "Paper Cranes in Stone",
+        "zhTitle": "石间纸鹤",
+        "src": "./assets/media/Paper_Cranes_in_Stone.mp3",
+        "note": "硬石头里折出轻纸鹤，写传统束缚与自我选择。"
+      },
+      {
+        "num": "03",
+        "title": "Tides of Jade",
+        "zhTitle": "碧潮回响",
+        "src": "./assets/media/Tides_of_Jade.mp3",
+        "note": "呼应惠安海岸的潮声和向海而生的开阔感。"
+      }
+    ],
+    "relatedWritingId": "writing-editorial"
+  },
+  {
+    "id": "ai-learning-box",
+    "index": "06",
+    "title": "AI Learning Box · AI 学习箱",
+    "subtitle": "把 B 站 / 小红书 / 抖音视频和图文自动整理成 Notion 笔记的小工具",
+    "year": "2026.09",
+    "category": "ai-interactive",
+    "tier": "selected",
+    "status": "completed",
+    "statusLabel": "MVP 已跑通",
+    "featured": true,
+    "featuredOrder": 6,
+    "layoutSpan": "half",
+    "cover": "./assets/projects/ruhua-gallery/ui-p6p7.jpg",
+    "isDiagramCover": true,
+    "heroCaption": "多平台内容自动提取、本地识别并同步进 Notion 的学习工具",
+    "summary": "为了解决“收藏了一堆财经和学习视频却从不复盘”的问题，做了这个本地 AI 学习箱：丢进去链接或截图，本地自动提取语音字幕和图片文字，核对原话防 AI 乱编，再自动存成 Notion 复盘卡片。",
+    "background": "平时刷到干货视频和图文，记笔记太慢，直接让大模型总结又容易胡编数据。所以我做了这套带「原话证据标号」的工具，让每条总结都能查回原文，不放心的地方直接标出来。",
+    "role": "产品需求设计、多平台真实验收测试、防幻觉校验规划（AI 辅助开发）",
+    "process": "先搭好 VidkNot 视频提取，再一步步接通 B 站字幕/本地语音转文字、小红书图文识图（5 图 5/5 通过）、抖音视频和 8 图集识图（8/8 通过），最后接上 Notion 单卡片更新和本地缓存。",
+    "outcome": "本地 MVP 完整可跑，支持链接、本地音视频、截图和粘贴文本，所有主要平台均已完成真实样本验收。",
+    "tools": [
+      "Python 3.12",
+      "RapidOCR / 本地语音识别",
+      "Notion API",
+      "RAG 检索"
+    ],
+    "exhibitType": "architecture",
+    "pipelineSteps": [
+      {
+        "step": "01 · 输入内容",
+        "title": "发链接或拖文件",
+        "desc": "支持 B 站、小红书、抖音链接，也支持本地视频、音频、截图或直接粘贴文字"
+      },
+      {
+        "step": "02 · 本地提取",
+        "title": "不传原图，本地识别",
+        "desc": "优先抓字幕，没字幕走本地语音转文字，图片文字用本地 RapidOCR 提取"
+      },
+      {
+        "step": "03 · 防编造核对",
+        "title": "每条结论标出处",
+        "desc": "区分正文、口播和图片文字三种来源，识别不清或没依据的数字绝不瞎猜"
+      },
+      {
+        "step": "04 · 自动归档",
+        "title": "同步 Notion 卡片",
+        "desc": "相同内容自动走缓存不重复跑，直接更新成整洁的 Notion 复盘页"
+      }
+    ],
+    "platformMatrix": [
+      {
+        "platform": "Bilibili 视频",
+        "status": "已跑通",
+        "detail": "字幕优先，无字幕自动走本地语音转文字"
+      },
+      {
+        "platform": "小红书 图文与视频",
+        "status": "已跑通",
+        "detail": "5 图真实笔记 OCR 5/5 准确提取并入库 Notion"
+      },
+      {
+        "platform": "抖音 视频与图片集",
+        "status": "已跑通",
+        "detail": "支持分享口令短链解析，8 图集 OCR 8/8 验收通过"
+      },
+      {
+        "platform": "本地音视频 / 截图 / 文本",
+        "status": "已跑通",
+        "detail": "纯本地提取，复用同一套整理与归档流程"
+      }
+    ]
+  },
+  {
+    "id": "xiaoke-pet",
+    "index": "07",
+    "title": "小可桌面助手",
+    "subtitle": "受《魔卡少女樱》小可启发的 Windows 桌面互动宠物",
+    "year": "2026.07–08",
+    "category": "ai-interactive",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "可运行成品",
+    "featured": false,
+    "cover": "./assets/projects/xiaoke-pet/desktop-live-bubble.jpg",
+    "heroCaption": "小可桌面助手 · Windows 桌面真实运行画面",
+    "summary": "我做的第一个 Vibe Coding 项目：一只悬浮在 Windows 桌面、能拖动的小可桌宠。会眨眼、自己散步、被戳会做表情，还带 25 分钟番茄钟、喝水提醒和查天气。",
+    "background": "写稿剪片子经常一坐好几个小时，想在电脑右下角放一只可爱但不打扰人的小宠物，提醒我专注、休息和喝水。",
+    "role": "角色形象定制、功能与右键菜单设计、WPF/Electron 双版本调试打包",
+    "process": "最先做了 Electron 便携版，后来为了更省内存改成 PowerShell + WPF 轻量版，专门生成了 11 组动作帧和 9 种透明 PNG 表情，双击就能直接开番茄钟。",
+    "outcome": "完成双击即可运行的 `run_pet.bat` 轻量桌面程序和 16 方向完整动画帧（下方可直接点击试玩 9 种真实状态）。",
+    "tools": [
+      "PowerShell / WPF",
+      "Electron",
+      "Python 图像处理"
+    ],
+    "exhibitType": "pet-playground",
+    "petStates": [
+      {
+        "id": "idle",
+        "label": "待机",
+        "src": "./assets/projects/xiaoke-pet/state-idle.png",
+        "bubble": "今天也要好好推进手头的事哦！"
+      },
+      {
+        "id": "happy",
+        "label": "开心",
+        "src": "./assets/projects/xiaoke-pet/state-happy.png",
+        "bubble": "耶，刚做完一项任务！"
+      },
+      {
+        "id": "study",
+        "label": "番茄钟",
+        "src": "./assets/projects/xiaoke-pet/state-study.png",
+        "bubble": "25 分钟专注开始，先别刷手机啦。"
+      },
+      {
+        "id": "sleep",
+        "label": "小憩",
+        "src": "./assets/projects/xiaoke-pet/state-sleep.png",
+        "bubble": "zzZ... 休息 5 分钟再继续。"
+      },
+      {
+        "id": "clicked",
+        "label": "被戳到",
+        "src": "./assets/projects/xiaoke-pet/state-clicked.png",
+        "bubble": "记得起来喝口温水呀！"
+      },
+      {
+        "id": "drag",
+        "label": "拖动中",
+        "src": "./assets/projects/xiaoke-pet/state-drag.png",
+        "bubble": "要把我放到屏幕哪一边呀？"
+      },
+      {
+        "id": "shy",
+        "label": "害羞",
+        "src": "./assets/projects/xiaoke-pet/state-shy.png",
+        "bubble": "被夸了有点不好意思…"
+      },
+      {
+        "id": "surprised",
+        "label": "查天气",
+        "src": "./assets/projects/xiaoke-pet/state-surprised.png",
+        "bubble": "出门前记得看看今天天气哦！"
+      },
+      {
+        "id": "cry",
+        "label": "委屈",
+        "src": "./assets/projects/xiaoke-pet/state-cry.png",
+        "bubble": "好久没点我玩了…"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/projects/xiaoke-pet/desktop-live-bubble.jpg",
+        "caption": "Windows 桌面真实运行画面（互动气泡）"
+      },
+      {
+        "src": "./assets/projects/xiaoke-pet/desktop-live-menu.jpg",
+        "caption": "真实右键功能菜单（番茄钟 / 查天气 / 选择状态 / 喝水提醒 / 自动散步）"
+      },
+      {
+        "src": "./assets/projects/xiaoke-pet/program-cover.jpg",
+        "caption": "程序真实状态贴图总览"
+      },
+      {
+        "src": "./assets/projects/xiaoke-pet/program-spritesheet.jpg",
+        "caption": "程序 11 组动作帧序列图（待机 / 跑动 / 挥手 / 跳跃等）"
+      },
+      {
+        "src": "./assets/projects/xiaoke-pet/program-directions.jpg",
+        "caption": "程序 16 方向视线追踪素材图"
+      }
+    ]
+  },
+  {
+    "id": "memory-deletion-service",
+    "index": "08",
+    "title": "记忆删除服务 · AI 短剧首帧练习",
+    "subtitle": "双主角脸型服装锁定 + 前 22 镜 16:9 首帧一致性练习",
+    "year": "2026.10",
+    "category": "aigc-film",
+    "tier": "experiment",
+    "status": "completed",
+    "statusLabel": "AIGC 练习",
+    "featured": false,
+    "cover": "./assets/projects/memory-deletion-service/shot-s002.jpg",
+    "heroCaption": "S002 · 双人合照首帧练习",
+    "summary": "一次 AI 短剧前期首帧练习：先锁定主角「江默」「闻溪」两张身份母版，再按分镜逐张验收前 22 个镜头的 16:9 首帧并配上可灵动作词。",
+    "background": "做 AI 短剧最头疼人物换个镜头就变脸、衣服道具对不上。这个项目专门把角色锁死、逐镜质检和动作起点预留跑通，后面的《记忆修理铺》直接沿用了这套经验。",
+    "role": "发起与统筹、角色母版锁定、逐镜连续性审核、交付打包",
+    "process": "把前 60 秒拆成 A 组友情回忆、B 组关系变冷和 S19–S22 三批，逐张查左右手道具、衣服细节和画面余量，有穿帮的（比如 S012 裤子错了）直接退回重做直到全部过关。",
+    "outcome": "完成 2 张角色母版、22 张精确 1664×936（16:9）正式首帧和配套分镜、可灵上传清单。",
+    "tools": [
+      "角色身份锁定",
+      "分镜管理",
+      "可灵动作提示词"
+    ],
+    "exhibitType": "gallery",
+    "gallery": [
+      {
+        "src": "./assets/projects/memory-deletion-service/master-jm.jpg",
+        "caption": "主角母版 · 江默"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/master-wx.jpg",
+        "caption": "主角母版 · 闻溪"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s001.jpg",
+        "caption": "S001 · 开场首帧"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s002.jpg",
+        "caption": "S002 · 双人合照"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s005.jpg",
+        "caption": "S005 · 友情回忆"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s008.jpg",
+        "caption": "S008 · 过渡镜头"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s010.jpg",
+        "caption": "S010 · 关系变冷起点"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s013.jpg",
+        "caption": "S013 · 疏离中景"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s016.jpg",
+        "caption": "S016 · 手持亮屏（留空后期叠字）"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s018.jpg",
+        "caption": "S018 · 低头动作余量"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s019.jpg",
+        "caption": "S019 · 正式首帧"
+      },
+      {
+        "src": "./assets/projects/memory-deletion-service/shot-s022.jpg",
+        "caption": "S022 · 情绪转折"
+      }
+    ]
+  },
+  {
+    "id": "aigc-motion-reel",
+    "index": "09",
+    "title": "AIGC 风格练习集",
+    "subtitle": "中国古代光影、水彩几何印刷风（爱丽丝）、手工纸雕与写实农耕练习",
+    "year": "2026.10–12",
+    "category": "aigc-film",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "5 支视频 + 1 组逐帧",
+    "featured": false,
+    "cover": "./assets/projects/aigc-motion/poster-ancient-moon.jpg",
+    "heroCaption": "中国古代月夜庭院 AIGC 视频练习",
+    "summary": "系统测试不同视觉画风在 AIGC 生成中的稳定度与镜头表现力：包含中国古代光影、Gemini 粉刷几何水彩、手工纸雕、写实农耕 5 支动态视频练习，以及「水彩几何印刷风」《爱丽丝掉进树洞》10 秒逐帧动画练习。",
+    "background": "正式启动动画短片之前，通过高密度的多风格实验摸清模型在角色一致性、材质肌理和运镜上的可控边界。",
+    "role": "独立完成风格参考拆解、关键帧与三视图控制、Prompt 迭代及动态生成",
+    "process": "逐项测试电影运镜、水彩几何印刷笔触与立体剪纸景深，用逐秒关键帧与短片段反复验证连贯性。",
+    "outcome": "沉淀 5 支可播放的多风格 AIGC 动态练习视频及 1 组《爱丽丝》水彩几何印刷风 10 秒逐帧测试。",
+    "tools": [
+      "Gemini 图像/视频",
+      "MiniMax / 海螺",
+      "镜头提示词",
+      "逐帧风格控制"
+    ],
+    "exhibitType": "video-multi",
+    "videos": [
+      {
+        "title": "练习 01 · 中国古代月夜庭院",
+        "poster": "./assets/projects/aigc-motion/poster-ancient-moon.jpg",
+        "videoUrl": "./assets/media/aigc-ancient-moon.mp4",
+        "cosVideoUrl": "",
+        "note": "古风夜景灯火与景深构图练习（点击直接播放）"
+      },
+      {
+        "title": "练习 02 · Gemini 粉刷几何水彩风格",
+        "poster": "./assets/projects/aigc-motion/poster-watercolor-brush.jpg",
+        "videoUrl": "./assets/media/aigc-watercolor-brush.mp4",
+        "cosVideoUrl": "",
+        "note": "水彩几何印刷与粉刷肌理动态练习（与下方爱丽丝同属水彩几何印刷风测试）"
+      },
+      {
+        "title": "练习 03 · Gemini 手工纸雕工艺风格",
+        "poster": "./assets/projects/aigc-motion/poster-papercut-alice.jpg",
+        "videoUrl": "./assets/media/aigc-papercut-alice.mp4",
+        "cosVideoUrl": "",
+        "note": "多层立体剪纸与景深穿梭测试（直接启发了《记忆修理铺》的奇幻世界）"
+      },
+      {
+        "title": "练习 04 · 农民农耕写实风格",
+        "poster": "./assets/projects/aigc-motion/poster-farmer.jpg",
+        "videoUrl": "./assets/media/aigc-farmer-realism.mp4",
+        "cosVideoUrl": "",
+        "note": "夕阳逆光人物皮肤与电影写实光影练习"
+      },
+      {
+        "title": "练习 05 · 中国古代 40s 完整剪辑版",
+        "poster": "./assets/projects/aigc-motion/poster-ancient-moon.jpg",
+        "videoUrl": "./assets/media/web-aigc-ancient-40s.mp4",
+        "cosVideoUrl": "",
+        "note": "40 秒古风多镜头完整剪辑练习（点击直接播放）"
+      }
+    ],
+    "aliceStudy": {
+      "title": "《爱丽丝掉进树洞》10 秒逐帧动画练习 · 水彩几何印刷风",
+      "subtitle": "Watercolor Geometric Print · 00s–10s 逐秒关键帧与角色三视图测试",
+      "description": "正式开做《记忆修理铺》前的 10 秒风格实验：采用水彩几何印刷风（Watercolor Geometric Print），将爱丽丝掉进树洞拆成 00s 到 10s 逐秒关键帧，专门测试角色三视图锁定与水彩几何肌理在连续镜头里的稳定性。",
+      "frames": [
+        {
+          "src": "./assets/projects/alice-style-rd/alice-cover.jpg",
+          "caption": "角色三视图设定 · 水彩几何印刷风"
+        },
+        {
+          "src": "./assets/projects/alice-style-rd/frame-00s.jpg",
+          "caption": "00s · 水彩几何印刷风关键帧"
+        },
+        {
+          "src": "./assets/projects/alice-style-rd/frame-02s.jpg",
+          "caption": "02s · 水彩几何印刷风关键帧"
+        },
+        {
+          "src": "./assets/projects/alice-style-rd/frame-04s.jpg",
+          "caption": "04s · 水彩几何印刷风关键帧"
+        },
+        {
+          "src": "./assets/projects/alice-style-rd/frame-06s.jpg",
+          "caption": "06s · 水彩几何印刷风关键帧"
+        },
+        {
+          "src": "./assets/projects/alice-style-rd/frame-08s.jpg",
+          "caption": "08s · 水彩几何印刷风关键帧"
+        },
+        {
+          "src": "./assets/projects/alice-style-rd/frame-10s.jpg",
+          "caption": "10s · 水彩几何印刷风关键帧"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hiv-science-comics",
+    "index": "10",
+    "title": "「科学防艾」AIGC 科普漫画",
+    "subtitle": "校园防艾科普大赛三连条漫创作与推送文案",
+    "year": "2026.10",
+    "category": "aigc-film",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "AIGC 漫画作品",
+    "featured": false,
+    "cover": "./assets/projects/hiv-science-comics/comic-01.jpg",
+    "heroCaption": "AIGC 科普长条漫画 · 01《抱一下，不会被传染》",
+    "summary": "为校园艾滋病防控科普大赛做的三张 AIGC 故事长条漫画，分三篇讲清楚“日常接触不会传染”“真实传播途径”和“理解关爱”，把枯燥科普变成轻松好读的漫画。",
+    "background": "普通文字科普大家很少耐心看完，用统一的校园角色和四格分镜画成条漫，更适合公众号和朋友圈转发。",
+    "role": "科普脚本、AIGC 漫画人物一致控制、长图排版与推送文案",
+    "process": "把知识点拆成三段小故事，控制人物画风和配色统一，同步写好配套推送文案。",
+    "outcome": "完成 3 张高清竖版 AIGC 科普条漫和配套推文。",
+    "tools": [
+      "AIGC 漫画创作",
+      "分镜脚本",
+      "长图排版"
+    ],
+    "exhibitType": "gallery",
+    "gallery": [
+      {
+        "src": "./assets/projects/hiv-science-comics/comic-01.jpg",
+        "caption": "条漫 01 · 日常接触不会被传染"
+      },
+      {
+        "src": "./assets/projects/hiv-science-comics/comic-02.jpg",
+        "caption": "条漫 02 · 科学了解传播途径"
+      },
+      {
+        "src": "./assets/projects/hiv-science-comics/comic-03.jpg",
+        "caption": "条漫 03 · 少一点误解，多一点关爱"
+      }
+    ]
+  },
+  {
+    "id": "her-shore",
+    "index": "11",
+    "title": "《Her shore》她的海岸",
+    "subtitle": "2026“外研社·国才杯”短视频赛项｜“数说中国”参赛作品",
+    "year": "2026",
+    "category": "video-film",
+    "tier": "project",
+    "status": "live",
+    "statusLabel": "B 站已发布",
+    "featured": false,
+    "cover": "./assets/projects/videos/poster-her-shore.jpg",
+    "heroCaption": "《Her shore》她的海岸 · 外研社·国才杯短视频赛项",
+    "summary": "2026“外研社·国才杯”短视频赛项“数说中国”主题参赛短片，我在团队里担任导演。作品聚焦惠安海岸女性的真实故事，现已在 B 站公开发布。",
+    "background": "配合“数说中国”主题，希望跳出宏大口号，从闽南海岸女性的细节和生活切口出发，用更细腻、有温度的镜头讲给国内外观众看。",
+    "role": "导演（团队参赛作品）",
+    "process": "负责整支片子的叙事节奏、画面风格定调与拍摄剪辑方向把控，时长 2 分 58 秒。",
+    "outcome": "完整交付参赛并发布至哔哩哔哩（可直接在本页嵌入播放或跳转 B 站观看）。",
+    "tools": [
+      "短片导演",
+      "视觉叙事",
+      "跨文化表达"
+    ],
+    "exhibitType": "bilibili-video",
+    "bvid": "BV1xbtW6UED9",
+    "bilibiliUrl": "https://bili2233.cn/NBWe4w4"
+  },
+  {
+    "id": "rooting-to-the-sea",
+    "index": "12",
+    "title": "向海扎根",
+    "subtitle": "第九届「外教社杯」全国短视频大赛参赛作品",
+    "year": "2026.08",
+    "category": "video-film",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "竞赛成片",
+    "featured": false,
+    "cover": "./assets/projects/videos/poster-sea.jpg",
+    "heroCaption": "《向海扎根》Rooted by the sea · 外教社杯短视频大赛",
+    "summary": "第九届“外教社杯”短视频大赛作品，我担任项目组长，负责脚本、导演和剪辑。围绕“坚定文化自信，增进国际理解”主题，用海边生活细节讲文化传承。",
+    "background": "外教社杯看重文化表达和双语理解，我们在选题上避开说教，从闽南海边真实的物与人切入。",
+    "role": "项目组长 / 脚本 / 导演 / 剪辑（团队协作）",
+    "process": "牵头改了几轮脚本，跟拍筛选素材，后期自己做剪辑和逐帧审片校对。",
+    "outcome": "按期完成 3 分 42 秒完整竞赛成片。",
+    "tools": [
+      "脚本",
+      "导演",
+      "剪映专业版"
+    ],
+    "exhibitType": "video",
+    "videoUrl": "./assets/media/web-rooting-to-the-sea.mp4",
+    "cosVideoUrl": "",
+    "poster": "./assets/projects/videos/poster-sea.jpg"
+  },
+  {
+    "id": "eighth-beat-wall",
+    "index": "13",
+    "title": "隔墙的第八拍",
+    "subtitle": "2026 朋辈引航结对视频大赛微电影",
+    "year": "2026.11",
+    "category": "video-film",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "微电影成片",
+    "featured": false,
+    "cover": "./assets/projects/videos/poster-eighth-beat.jpg",
+    "heroCaption": "《隔墙的第八拍》· 朋辈引航参赛微电影",
+    "summary": "2026 国际政治与传播学院结对视频大赛作品，我担任组长，负责导演、拍摄和剪辑。讲两个在隔壁教室练主持和练舞的女生，因为《爱乐之城》结缘、互相陪练走出瓶颈的故事。",
+    "background": "想拍大学里很真实的一种陪伴：有人认真看你练一遍、帮你数拍子指出卡壳的地方，然后陪着你重来。",
+    "role": "组长 / 导演 / 拍摄 / 剪辑（5 人团队作品）",
+    "process": "借鉴《爱乐之城》的音乐节奏，开头用蒙版卡点快切倒叙，结尾用录像带画面收尾，前后打磨了详细分镜和旁白。",
+    "outcome": "完成完整参赛微电影成片与立意说明。",
+    "tools": [
+      "导演",
+      "拍摄",
+      "卡点蒙太奇剪辑",
+      "分镜"
+    ],
+    "exhibitType": "video",
+    "videoUrl": "./assets/media/web-eighth-beat.mp4",
+    "cosVideoUrl": "",
+    "poster": "./assets/projects/videos/poster-eighth-beat.jpg"
+  },
+  {
+    "id": "island-without-winter",
+    "index": "14",
+    "title": "在没有冬季的岛屿上",
+    "subtitle": "第一部自己独立完成全流程的意识流短片（别名：过冬天 / 伪夏）",
+    "year": "2026.01",
+    "category": "video-film",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "独立全流程",
+    "featured": false,
+    "cover": "./assets/projects/videos/poster-island.jpg",
+    "heroCaption": "《在没有冬季的岛屿上》· 封面《過冬天》",
+    "summary": "我第一部从写脚本、当导演、拍摄到剪辑全由自己一个人完成的意识流短片，讲一个闽南女生刚来北京读书时，在南北季节落差里的焦虑和自我和解。",
+    "background": "习惯了南方没有冬天的生活，第一次真正面对北方冬天时有很多说不出口的情绪，干脆拿镜头把它拍成了自己的第一支个人短片。",
+    "role": "脚本 / 导演 / 拍摄 / 剪辑（独立全流程完成）",
+    "process": "围绕光线、剥橘子和树影等日常细节随拍，剪辑时特意留出呼吸感和文字旁白节奏（“但在这里，冬天更像是一个谎言。”）。",
+    "outcome": "完成个人首部独立短片成片。",
+    "tools": [
+      "独立制片",
+      "摄影",
+      "剪辑调色"
+    ],
+    "exhibitType": "video",
+    "videoUrl": "./assets/media/web-island-without-winter.mp4",
+    "cosVideoUrl": "",
+    "poster": "./assets/projects/videos/poster-island.jpg",
+    "gallery": [
+      {
+        "src": "./assets/projects/videos/poster-island.jpg",
+        "caption": "主封面 · 《過冬天》"
+      },
+      {
+        "src": "./assets/projects/videos/poster-island-title.jpg",
+        "caption": "片名封面 · 《在没有冬季的島嶼上》"
+      },
+      {
+        "src": "./assets/projects/videos/poster-island-quote.jpg",
+        "caption": "片中空镜字幕 · “但在这里，冬天更像是一个谎言。”"
+      }
+    ]
+  },
+  {
+    "id": "beijing-lihou",
+    "index": "15",
+    "title": "北京哩厚",
+    "subtitle": "闽南语与北京日常碰撞的课程短片",
+    "year": "2026.06",
+    "category": "video-film",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "短片成片",
+    "featured": false,
+    "cover": "./assets/projects/videos/poster-beijing.jpg",
+    "heroCaption": "《北京哩厚》片头标题帧",
+    "summary": "用闽南语打招呼的“哩厚”去碰撞北京城市生活的一支轻快短片，主要负责脚本构思和剪辑节奏把控。",
+    "background": "记录外地学生在京生活的有趣切片，节奏轻快接地气。",
+    "role": "脚本 / 剪辑",
+    "process": "搭好轻松的分段结构，剪辑时通过快节奏切换和字幕让片子更好看。",
+    "outcome": "完成完整成片。",
+    "tools": [
+      "脚本",
+      "剪映专业版"
+    ],
+    "exhibitType": "video",
+    "videoUrl": "./assets/media/web-beijing-lihou.mp4",
+    "cosVideoUrl": "",
+    "poster": "./assets/projects/videos/poster-beijing.jpg"
+  },
+  {
+    "id": "four-histories-video",
+    "index": "16",
+    "title": "四史主题短片",
+    "subtitle": "新文化运动与李大钊历史剪辑（含部分 AIGC 辅助画面）",
+    "year": "2026.06",
+    "category": "video-film",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "剪辑成片",
+    "featured": false,
+    "cover": "./assets/projects/videos/poster-four-histories.jpg",
+    "heroCaption": "《四史》短片开场烛光画面",
+    "summary": "讲述新文化运动与李大钊党史贡献的课程短片，我独立完成了全部剪辑、字幕和基础包装，并用了一部分 AIGC 画面来补足历史场景的视觉氛围。",
+    "background": "历史资料大多是老照片，为了不让视频太单调，试着用 AIGC 氛围画面和烛光转场把情绪串起来。",
+    "role": "剪辑 / 字幕 / 基础包装（独立完成）",
+    "process": "按历史时间线剪辑，克制排版字幕和音乐节奏。",
+    "outcome": "独立交付完整成片。",
+    "tools": [
+      "剪辑",
+      "AIGC 辅助画面",
+      "字幕包装"
+    ],
+    "exhibitType": "video",
+    "videoUrl": "./assets/media/web-four-histories.mp4",
+    "cosVideoUrl": "",
+    "poster": "./assets/projects/videos/poster-four-histories.jpg"
+  },
+  {
+    "id": "visual-collage-poster",
+    "index": "17",
+    "title": "拼贴视觉 · 海报与封面设计",
+    "subtitle": "动静态混合拼贴、活动海报与视频封面",
+    "year": "2026.06–09",
+    "category": "visual-product",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "视觉作品",
+    "featured": false,
+    "cover": "./assets/projects/visual-collage-poster/collage-01.jpg",
+    "heroCaption": "混合媒介静态拼贴",
+    "summary": "平时用手机随拍照片做的 6 张静态拼贴、1 条动态拼贴视频，加上原创活动海报和视频封面。喜欢用纸感贴纸、叠层和留白把普通照片做出杂志感。",
+    "background": "这套拼贴风格不仅用于平面练习，也直接用到了我的抖音账号视觉里，辨识度很高。",
+    "role": "独立完成创意、PS/LR 修图、动态拼贴与封面排版",
+    "process": "从生活照里挑主题色，做图层拼贴和排版，再把其中一组做成带微动效的短视频。",
+    "outcome": "沉淀出一套有个人辨识度的拼贴视觉风格。",
+    "tools": [
+      "Photoshop",
+      "Lightroom",
+      "动态拼贴"
+    ],
+    "exhibitType": "collage-motion",
+    "motionVideo": {
+      "poster": "./assets/projects/visual-collage-poster/dynamic-collage-poster.jpg",
+      "videoUrl": "./assets/media/dynamic-collage-01.mp4",
+      "caption": "动态拼贴实验（点击播放）"
+    },
+    "gallery": [
+      {
+        "src": "./assets/projects/visual-collage-poster/collage-01.jpg",
+        "caption": "静态拼贴 01"
+      },
+      {
+        "src": "./assets/projects/visual-collage-poster/collage-02.jpg",
+        "caption": "静态拼贴 02"
+      },
+      {
+        "src": "./assets/projects/visual-collage-poster/collage-03.jpg",
+        "caption": "静态拼贴 03"
+      },
+      {
+        "src": "./assets/projects/visual-collage-poster/collage-04.jpg",
+        "caption": "静态拼贴 04"
+      },
+      {
+        "src": "./assets/projects/visual-collage-poster/collage-05.jpg",
+        "caption": "静态拼贴 05"
+      },
+      {
+        "src": "./assets/projects/visual-collage-poster/collage-06.jpg",
+        "caption": "静态拼贴 06"
+      },
+      {
+        "src": "./assets/projects/visual-collage-poster/poster-01.jpg",
+        "caption": "活动主视觉海报"
+      },
+      {
+        "src": "./assets/projects/visual-collage-poster/video-cover-01.jpg",
+        "caption": "视频封面设计"
+      }
+    ]
+  },
+  {
+    "id": "editorial-douyin-ops",
+    "index": "18",
+    "title": "自媒体运营与公众号视觉排版",
+    "subtitle": "抖音「笑死鱼 Fourfishh」× 小红书「波粒鲨」数据复盘 & 秀米/公众号视觉排版",
+    "year": "2025.01–2026.12",
+    "category": "content-scripts",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "运营与排版",
+    "featured": false,
+    "cover": "./assets/projects/editorial-wechat/wechat-01.jpg",
+    "heroCaption": "自媒体运营复盘与公众号视觉排版作品（纯文字与文案作品已单独归入「原创文字与深度文案精选」）",
+    "summary": "聚焦账号运营增长与视觉排版能力：独立运营抖音「笑死鱼 Fourfishh」（14 条作品、累计获赞 1.4 万+、单条最高播放 3.4 万+）及小红书「波粒鲨」（起号阶段单篇互动率超 20%），并集中展示 5 组个人与学院公众号的视觉排版长图（文案与排版已独立分区呈现）。",
+    "background": "在保持图文视觉质感的同时，注重平台推荐机制与受众反馈，建立「选题拆解 → 视觉封面钩子 → 排版节奏 → 数据复盘」的完整运营闭环。",
+    "role": "独立运营账号、数据分析复盘、秀米与公众号长图视觉排版",
+    "process": "明确抖音「青春生活随拍 × 拼贴视觉」与小红书「精力保护计划」差异化定位；复盘爆款《初中记忆赛博存档》（87.6% 推荐流、人均浏览 7.2 张），同步负责学院宣传部多场活动推文视觉排版。",
+    "outcome": "抖音累计获赞 1.4 万+、单条最高播放 3.4 万+；小红书单篇赞览比超 20%；沉淀多组个人与学院公众号完整排版样张。",
+    "tools": [
+      "抖音 / 小红书运营",
+      "数据分析复盘",
+      "秀米 / 公众号排版",
+      "视觉封面设计"
+    ],
+    "exhibitType": "ops-editorial",
+    "metrics": [
+      {
+        "value": "1.4万+",
+        "label": "抖音累计获赞（笑死鱼 Fourfishh · 14 条）"
+      },
+      {
+        "value": "3.4万+",
+        "label": "抖音单条最高播放量"
+      },
+      {
+        "value": "20%+",
+        "label": "小红书「波粒鲨」单篇赞览比（起号实测）"
+      },
+      {
+        "value": "10+ 篇",
+        "label": "学院宣传部协作产出推文（最高阅读 800+）"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/projects/editorial-wechat/douyin-profile.jpg",
+        "caption": "抖音个人账号「笑死鱼 Fourfishh」主页数据实拍"
+      },
+      {
+        "src": "./assets/projects/editorial-wechat/wechat-01.jpg",
+        "caption": "个人公众号视觉排版 01 · 《十七岁那年的雨季》（全长图版式）"
+      },
+      {
+        "src": "./assets/projects/editorial-wechat/wechat-02.jpg",
+        "caption": "个人公众号视觉排版 02 · 《窗子之外 · 呼和浩特》（全长图版式）"
+      },
+      {
+        "src": "./assets/projects/editorial-wechat/wechat-03.jpg",
+        "caption": "学院公众号视觉排版 01 · 优秀团支部答辩活动"
+      },
+      {
+        "src": "./assets/projects/editorial-wechat/wechat-04.jpg",
+        "caption": "学院公众号视觉排版 02 · 党员红色观影活动"
+      },
+      {
+        "src": "./assets/projects/editorial-wechat/wechat-05.jpg",
+        "caption": "学院公众号视觉排版 03 · 体育节活动预热"
+      }
+    ]
+  },
+  {
+    "id": "writing-editorial",
+    "index": "19",
+    "title": "原创文字与深度文案精选",
+    "subtitle": "个人公众号「波粒二象鲨」原创散文 × 深度人物特稿《头巾之外》× 非虚构随笔与精选文案",
+    "year": "2025.11–2026.12",
+    "category": "content-scripts",
+    "tier": "project",
+    "status": "live",
+    "statusLabel": "文字与文案专场",
+    "featured": false,
+    "cover": "./assets/projects/editorial-wechat/copy-rainy-17-zoom.jpg",
+    "heroCaption": "原创深度文字与文案作品精选（与公众号视觉排版独立分区呈现）",
+    "summary": "集中呈现新闻学专业文字功底与独立表达力：收录个人公众号「波粒二象鲨」原创长文《水流过的地方｜仍源源不息的我们》（附微信原文直达与公众号二维码）、惠安女深度人物特稿《头巾之外》、历史人文随笔《铁上的体温》，以及个人与学院公众号的原创文案放大精读。",
+    "background": "文字是一切内容创作与影像叙事的底座。把纯文字写作、深度采写与宣传文案从视觉排版中独立出来展示，让读者更直观地感受到文本结构、细节观察与语感控制。",
+    "role": "独立采写、原创散文与非虚构写作、学院公众号主笔文案",
+    "process": "涵盖田野深访人物特稿（多轮提纲与五轮润色）、历史文物细节非虚构随笔、个人公众号长期书写，以及学院大型赛事新闻文案采编。",
+    "outcome": "持续运营个人原创公众号「波粒二象鲨」，沉淀人物特稿、人文随笔、游记散文与官方新闻文案等多元体裁作品。",
+    "tools": [
+      "深度人物特稿",
+      "非虚构写作",
+      "公众号原创长文",
+      "新闻与活动文案"
+    ],
+    "exhibitType": "writing-anthology",
+    "gzhCard": {
+      "name": "波粒二象鲨",
+      "tagline": "张思渝个人原创微信公众号 · 专栏「思君不见下渝州」",
+      "desc": "长期记录成长观察、旅途随笔与文化书写。微信扫码关注公众号，或直接点击下方按钮阅读最新原创推文完整版。",
+      "qrSrc": "./assets/projects/editorial-wechat/wechat-gzh-qr.jpg",
+      "articleUrl": "https://mp.weixin.qq.com/s/1YPNMkFCBbgWSn5yKC0l9w",
+      "articleTitle": "阅读微信原文：《水流过的地方 | 仍源源不息的我们》"
+    },
+    "articles": [
+      {
+        "id": "where-water-flows",
+        "genre": "个人公众号原创长文",
+        "date": "2026.12.09",
+        "title": "《水流过的地方｜仍源源不息的我们》",
+        "meta": "公众号「波粒二象鲨」· 收录于「思君不见下渝州」· 原创",
+        "externalUrl": "https://mp.weixin.qq.com/s/1YPNMkFCBbgWSn5yKC0l9w",
+        "externalLabel": "前往微信阅读完整版",
+        "quote": "“土地塑造河流，河流也塑造土地。……水过不一定无痕，总有十万八千梦，还温存于那片流动的水域，游弋于往日的曲折与圆满之间，泛出层叠波纹。”",
+        "excerpt": [
+          "山川是大地的骨骼，河流是其流动的脉搏。雨水落在山地，沿着地势汇成细流；被接纳的支流穿过山谷，越过平原，在漫长的流动中彼此汇聚。水流过的地方，村落与城市沿其而生，人的生活、语言与记忆，也在这样的水土之间慢慢生长出来。",
+          "但你要写闽南的水，就不止是写海。在闽南，水总细无声地渗入平日的饮食与言语，润泽万物，最终流往神明的来历与乡人的去处。常说闽南小孩淋的第一场雪是金银灰，焚香过后的灰烬随风飘散，落在石阶与孩童的肩头。",
+          "将时间的尺度拉长，文化的发展与水系的脉络存在着遥远的相似性，它有源流，有分岔与交汇，也有经年累月的沉积。我们自出生起，便浸润于这样一片流动的水域之中。"
+        ],
+        "fullParagraphs": [
+          "【01.水问｜最初的相识】我在临海的闽南文化里长大，无论是我足下的土地或是代表肉身的名字，生命从最初就存在着有关水的印记。冰凉、柔软、透明、没有形状——这是我对水的初印象。那是我第一次将手伸进江里，搅动水波，漾起水花，涟漪层层叠叠。那时候的我有些懵懂地发觉，我与水之间，有着一层天然的亲近。",
+          "【02.水文｜在水一方】晋江与九龙江携着上游的泥沙，在经年的流动与沉积中孕育出平原。追溯闽南民间信仰的源流，多有水的参与。譬如妈祖，人们在与海经年的相处中，逐渐熟稔水的习性，保有一份对其的敬畏。此去经年，海的彼岸，无数闽南人曾前去谋生——渡台、下南洋，随肉身一同迁徙的，还有附着于其上的母语、信仰与生活习性。",
+          "【03.水纹｜水过有痕】水与人的关系也是双向的。人们依水而居，因水而生，也在漫长的生活中修筑堤岸、改变河道。人与人之间的牵连有时是隐秘而弗觉的，有如沿途汇入河道的细流，未必声势浩荡，却也在改变着一条河的水量与形态。",
+          "生命的路途无尽似远洋，我们以水句读。那些人事或多早散尽于凡间风尘，然岁月过分美丽，水过不一定无痕，总有十万八千梦，还温存于那片流动的水域，游弋于往日的曲折与圆满之间，泛出层叠波纹。而我依然好奇未来的自己，正如儿时好奇那条望不见尽头的江。致仍源源不息的我们。"
+        ]
+      },
+      {
+        "id": "beyond-headscarf",
+        "genre": "深度人物特稿",
+        "date": "2026.11",
+        "title": "《头巾之外》",
+        "meta": "数字新闻人物特稿 · 惠安大岞村受访者张琼深度采写（原收录于 AIGC 联动，现归入文字创作专场）",
+        "quote": "“‘最糟糕的，我能接受吗？我一定不会是想最好的。’面对重大决定时，张琼会先考虑能否承担结果，才决定要不要做。”",
+        "excerpt": [
+          "十五六岁时，张琼一个人跑到订亲对象家里退婚，讲完就跑，这是她做的第一个决定。张琼来自惠安大岞村，出生于1974年前后，家中四姐妹一弟，她排行老大。黄斗笠、花头巾、短上衣和宽筒裤，构成了人们熟悉的惠安女形象。文化符号是熟悉的，但人们对于具体的惠安女却常常是陌生的。",
+          "在具体的访谈里，张琼讲起的生活，有退婚后母亲的憔悴、离婚时答应偿还的17.8万元债务，也有后来在石雕厂设计两联单、自学日语对接日本客商、跑三十多万公里出租车还债、连开五家手机店又果断转身到半月湾经营民宿的经历。",
+          "她讲起自己在每次做重大决定前特殊的“仪式”——隔绝外界通讯，把自己关在家里，三天三夜折一千只千纸鹤，要求一只都不能折破。她借助重复、高度专注的手工劳作，在一片纷扰中找到自己的思考。"
+        ],
+        "fullParagraphs": [
+          "【退婚——命运的转折】那时的惠安，张琼的婚约是在她还没满周岁时定下的。到了十五六岁，她独自走到对方家说两三句话就跑了。在她的记忆里，从进门到离开，对方母亲一直微笑没有说话——后来她听说那位母亲也曾因娃娃亲被叫回结婚。“我是我们村里面，我们那个年代唯一退婚的一个。”她把自己称作那套早婚习俗的“尾巴”。",
+          "【谋生——坚韧的她】十几岁时，她在石雕墓碑厂做水磨女工，见工厂月底总停工对账，便在宿舍上铺琢磨出「两联单」制度，四五个月后调入办公室并自学日语对接日本客商。离婚后她借钱买车跑出租，车上常备免费矿泉水与报刊，两年八个月跑了三十多万公里还清债务；2005年盘下手机店，最多时拥有五家门店、月代缴话费超百万元。",
+          "【转身——五家店之后】2014年面对互联网冲击，她清醒判断“不是行业没落了，而是我的能力支撑不了互联网”，果断关掉四家店、把最后一家送给店长。2017年转赴半月湾做民宿，2023年又在众人看涨文旅时提前止损退股。每次重大抉择前，她都闭门七十多小时折一千只脆纸千纸鹤，反复问自己最坏的结果能否承担。",
+          "【安顿——把时间留给自己】楼上墙上挂着母亲和奶奶留下的头巾。她说以前惠安女干完农活回来，头巾和衣裤都要叠得像书一样整齐：“即使在艰苦劳动中，仍然保持对美的追求。”熟悉的头巾之外，张琼把更多时间留给了读书、抄书与琵琶，回头看一路取舍，依然淡定：“做了再说嘛，最坏的结果我已经先想了，可以接受，那就做呗。”"
+        ]
+      },
+      {
+        "id": "warmth-on-steel",
+        "genre": "历史人文非虚构随笔",
+        "date": "2026.11",
+        "title": "《铁上的体温》",
+        "meta": "「历史深处的回响」主题写作 · 围绕中国国家博物馆长征钢制理发推子展开",
+        "quote": "“长征叙述中，战役和山川关隘构成了宏阔的历史坐标；这把十五厘米长的钢制推子却把目光引向行军的间隙——头发的柔软，牵连着人的细腻，让宏大叙事里的生命重新有了可以辨认的温度。”",
+        "excerpt": [
+          "一把理发推子，钢制，长十五厘米。中国国家博物馆的展览资料记载，1935年9月，中央红军突破腊子口天险后，在清理战场时发现了这把推子，此后理发员曾用它为任弼时、贺龙理发。这把推子就这样从战场进入部队的日常，也曾贴近队伍中一张张面容。",
+          "头发柔软，贴着头皮生长，剪去一截，过些日子又会长出来。理发需要彼此互相靠近，坐着的人微微低头，理发的人拿起工具，照料耳侧与鬓角。这个寻常动作里，写着身体的信任。",
+          "采访中，九十三岁的长征理发员钟枝棋回忆为肖华刮胡子前准备了一盆热水先软化胡须。持刀的人需要拿捏分寸，而把脸交给另一个人，也包含着一份信任。如今推子作为文物被保存，但隔着漫长岁月，它会让人想起一段艰难的路曾由这样具体的身体共同承担，又曾被另一双手小心地照料。"
+        ],
+        "fullParagraphs": [
+          "一把理发推子，钢制，长十五厘米。1935年9月，中央红军突破腊子口天险后在清理战场时发现了这把推子，交由部队理发员保存，此后曾贴近队伍中一张张面容。",
+          "头发柔软，贴着头皮生长，剪去一截，过些日子又会长出来。理发需要彼此互相靠近，坐着的人微微低头，理发的人拿起工具，照料耳侧与鬓角。这个寻常动作里，写着身体的信任。走在长征路上的人，也会在意整洁，感到疼痛与疲倦。头发的柔软，牵连着人的细腻，也让那些曾经被宏大叙事概括的生命，重新有了可以辨认的温度。",
+          "另一份关于长征理发员钟枝棋的采访里，他十一岁学剃头，参军时带着又旧又钝的剃刀。行军没条件磨刀，剃头常弄疼人，战士们一边咬牙忍痛，一边打趣说不剃头就成了“长头发的大姑娘”。在为肖华刮胡子前，钟枝棋细心准备了一盆热水先软化胡须；肖华打趣“弄破了可缝不了呀”，刮完后摸着下巴赞口不绝。",
+          "共同的理想使他们走在同一条路上，彼此的体恤则在日常往来中加深了队伍内部的联系。如今那把推子被作为文物保存，它曾贴近的头发与胡须早已无从寻见，但隔着漫长岁月，它会让人想起：一段艰难的路，曾经由这样具体的身体共同承担；而那些身体，又曾被另一双手小心地照料。"
+        ]
+      }
+    ],
+    "copyHighlights": [
+      {
+        "tag": "个人公众号原创文案 · 放大精读",
+        "title": "《十七岁那年的雨季》",
+        "meta": "公众号「波粒二象鲨」· 2026.04.16 · 文案 & 排版：张思渝",
+        "quote": "“苦痛是底色，坚韧是保护色——我们凝视它，仍不被脚下的那片泥沼所牵扯。……雨季不再来，我要你明媚而灿烂，重复百万次热烈轰鸣的绽放。”",
+        "note": "开篇以“潮湿的绿”和“手指无意间触到玻璃的裂缝”切入青春记忆的钝感，结尾从个体情绪延展至对生命本身的肯定（右侧为高清放大文字截选，点击可继续放大阅读）。",
+        "images": [
+          {
+            "src": "./assets/projects/editorial-wechat/copy-rainy-17-zoom.jpg",
+            "caption": "《十七岁那年的雨季》开篇文案放大截选"
+          },
+          {
+            "src": "./assets/projects/editorial-wechat/copy-rainy-17-ending.jpg",
+            "caption": "《十七岁那年的雨季》收尾文案放大截选"
+          }
+        ]
+      },
+      {
+        "tag": "个人公众号游记散文 · 放大精读",
+        "title": "《窗子之外 · 旅行行记 EP01 呼和浩特》",
+        "meta": "公众号「波粒二象鲨」· 独立旅途随笔 · 文案 & 排版：张思渝",
+        "quote": "“山丘裸露出大地的骨骼，流水侵蚀的痕迹留在沟壑里，堆叠的黄土层刻着风曾经的驻足。……从前反复诵忆的‘沟壑纵横、地表破碎’和亲眼看见的黄土高原是两种感觉。”",
+        "note": "把地理学科的理性词条与亲临内蒙古高原的视觉震颤形成对照，写景克制且有节奏感。",
+        "images": [
+          {
+            "src": "./assets/projects/editorial-wechat/copy-window-hohhot-zoom.jpg",
+            "caption": "《窗子之外 · 呼和浩特》开篇与黄土高原段放大截选"
+          }
+        ]
+      },
+      {
+        "tag": "学院公众号官方新闻文案 · 标注文案",
+        "title": "《国际政治与传播学院职业规划大赛院赛选拔圆满收官》",
+        "meta": "北语国际政治与传播学院 · 2025.11.25 · 文案：张思渝（文案与排版分离分工）",
+        "quote": "规范、精炼的学院官方新闻报道语体：清晰提炼成长赛道与就业赛道评审逻辑、赛事流程与育人导向。",
+        "note": "该篇推文由本人专门担任文案主笔（非排版分工），此处放大截取成长赛道与就业赛道核心正文段落，清晰呈现官方活动稿件的采写与结构提炼能力。",
+        "images": [
+          {
+            "src": "./assets/projects/editorial-wechat/copy-career-contest-zoom.jpg",
+            "caption": "学院职业规划大赛新闻文案核心正文放大截选（文案：张思渝）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "original-scripts",
+    "index": "20",
+    "title": "影视与短视频分镜脚本精选",
+    "subtitle": "按时间排序展示 4 部真实拍摄执行分镜表完整截图（2026.08 — 2026.11）",
+    "year": "2026.08–11",
+    "category": "content-scripts",
+    "tier": "project",
+    "status": "completed",
+    "statusLabel": "4 部表格脚本",
+    "featured": false,
+    "cover": "./assets/projects/scripts/03-eighth-beat-p01.jpg",
+    "heroCaption": "真实执行分镜脚本表格截图精选（点击任意表格页可放大细读每一镜）",
+    "summary": "按时间顺序收录 4 部真实投入拍摄或参赛的影视分镜脚本，采用完整表格页截图呈现（含场次镜号、时间码、景别焦段、机位调度、中英台词旁白、音效转场与现场拍摄排期表）。",
+    "background": "无论是跨文化竞赛片、校园微电影还是大型活动纪实，清晰可落地的执行分镜表是团队高效协作与成片节奏控制的核心依据。",
+    "role": "主创编剧 / 分镜规划 / 现场拍摄排期统筹",
+    "process": "结合实地勘景与成片节奏逐镜撰写分镜表，精确标注焦段（35mm/50mm/70mm）、转场动作桥、声音 J-cut 与多场景色标，确保团队拿到表格即可直接开拍。",
+    "outcome": "沉淀 4 部结构规范的完整分镜脚本，其中《隔墙的第八拍》获学院视频大赛二等奖，《一鹤一程》与《中式秋天》用于跨文化短视频竞赛与国际传播实践。",
+    "tools": [
+      "执行分镜脚本",
+      "镜头焦段与调度",
+      "双语旁白撰写",
+      "现场排期统筹"
+    ],
+    "exhibitType": "script-tables",
+    "scriptGroups": [
+      {
+        "id": "one-crane",
+        "date": "2026.08",
+        "tag": "01 · 跨文化竞赛分镜脚本",
+        "title": "《One Crane at a Time 一鹤一程》",
+        "meta": "外教社杯短视频大赛 · 6 幕双语台词 + 实拍/AI 制作备注（D1 晋江五店市 + D2 惠安）",
+        "note": "围绕惠安女张琼“折一千只纸鹤做决定”的真实人生切口，设计六场双语叙事分镜，逐镜写清转场匹配剪辑（如头巾棱角切石墙线条）、真人原声出镜秒数与现场清场备注。",
+        "pages": [
+          {
+            "src": "./assets/projects/scripts/01-one-crane-p01.jpg",
+            "caption": "2026.08｜《一鹤一程》P1 · 场景一「敲开那扇门」双语台词与机位调度表"
+          },
+          {
+            "src": "./assets/projects/scripts/01-one-crane-p02.jpg",
+            "caption": "2026.08｜《一鹤一程》P2 · 场景二「被写好的剧本」与场景三「一千只纸鹤」"
+          },
+          {
+            "src": "./assets/projects/scripts/01-one-crane-p06.jpg",
+            "caption": "2026.08｜《一鹤一程》P6 · 场景六「归来与远航」文化自信收束段落"
+          }
+        ]
+      },
+      {
+        "id": "chinese-autumn",
+        "date": "2026.09–10",
+        "tag": "02 · 二十四节气执行分镜表",
+        "title": "《带你过一个中式秋天》",
+        "meta": "跨文化二十四节气短视频 · 全稿 22 页 · 精确到焦段、机位高度与起止帧动作",
+        "note": "从序幕快切到“圭表日影—捡秋—写秋—饮秋”多幕结构，详尽标注 35mm/50mm/70mm/85mm 焦段、机位离地高度、始末画面状态及中英双语旁白入点。",
+        "pages": [
+          {
+            "src": "./assets/projects/scripts/02-chinese-autumn-p01.jpg",
+            "caption": "2026.09–10｜《带你过一个中式秋天》P1 · 序幕焦段景别与街头快切表"
+          },
+          {
+            "src": "./assets/projects/scripts/02-chinese-autumn-p05.jpg",
+            "caption": "2026.09–10｜《带你过一个中式秋天》P5 · 第二幕「圭表日影与谷物露水」精拍表"
+          },
+          {
+            "src": "./assets/projects/scripts/02-chinese-autumn-p15.jpg",
+            "caption": "2026.09–10｜《带你过一个中式秋天》P15 · 第四幕 B「写秋」桌面动作桥设计"
+          }
+        ]
+      },
+      {
+        "id": "eighth-beat",
+        "date": "2026.11.06",
+        "tag": "03 · 微电影分镜脚本（学院二等奖）",
+        "title": "《隔墙的第八拍》",
+        "meta": "2026 朋辈引航结对视频大赛 · 全稿 12 页 / 69 镜 · 彩色场次色标 + 紫色闪黑转场",
+        "note": "用绿色/蓝色/暖橙三色直观区分「室外 / 教室组 / 舞蹈室」三类拍摄场景，紫色分隔条标示闪黑转场与声音跨场，兼顾《爱乐之城》音乐卡点、同期声与落幕动态胶卷四格设计。",
+        "pages": [
+          {
+            "src": "./assets/projects/scripts/03-eighth-beat-p01.jpg",
+            "caption": "2026.11.06｜《隔墙的第八拍》P1 · 序幕蒙版快切表与彩色场景色标体系"
+          },
+          {
+            "src": "./assets/projects/scripts/03-eighth-beat-p05.jpg",
+            "caption": "2026.11.06｜《隔墙的第八拍》P5 · 第二幕「分享音乐与日常」双人互动调度"
+          },
+          {
+            "src": "./assets/projects/scripts/03-eighth-beat-p11.jpg",
+            "caption": "2026.11.06｜《隔墙的第八拍》P11 · 落幕英播成果与动态胶卷四格收尾"
+          }
+        ]
+      },
+      {
+        "id": "youth-day",
+        "date": "2026.11.27",
+        "tag": "04 · 活动宣传片分镜与现场排期",
+        "title": "《三方联合团日活动｜分镜拍摄脚本》",
+        "meta": "25信科 / 26信科 / 25国传1班联合活动 · 含片头视觉图示、成片分镜表与现场排期表",
+        "note": "面向多班级半日外拍活动设计的实战脚本：前置片头转场实拍参考图示，主表串联创意片头、教室共学与科技馆实践，并在文末配套精确到 15 分钟的现场拍摄排期与原声采访句式。",
+        "pages": [
+          {
+            "src": "./assets/projects/scripts/04-youth-day-p01.jpg",
+            "caption": "2026.11.27｜《三方联合团日活动》P1 · 开头转场实拍图示 + 创意片头分镜表"
+          },
+          {
+            "src": "./assets/projects/scripts/04-youth-day-p03.jpg",
+            "caption": "2026.11.27｜《三方联合团日活动》P3 · 尾声多屏感悟分镜 + 03 现场拍摄排期安排"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mobile-photography",
+    "index": "21",
+    "title": "日常手机摄影与后期",
+    "subtitle": "9 张随拍精选（独立 Photoshop / Lightroom 调色）",
+    "year": "2025–2026",
+    "category": "experiments",
+    "tier": "archive",
+    "status": "completed",
+    "statusLabel": "摄影档案",
+    "featured": false,
+    "cover": "./assets/projects/mobile-photography/landscape-01.jpg",
+    "heroCaption": "日常随拍与后期调色精选",
+    "summary": "平时出门用手机随手拍的 9 张照片，涵盖风景、小动物和人像，全部自己用 Lightroom 和 Photoshop 修图调色。",
+    "background": "平时练构图、看光线和调色感最直接的方式就是多拍多修，对后来做视频调色和写 AI 光影提示词帮助很大。",
+    "role": "独立拍摄、Lightroom 调色、Photoshop 精修",
+    "process": "尽量保留现场自然的空气感和光线层次，不做太重的网红滤镜。",
+    "outcome": "精选归档风景 5 张、动物 3 张、人像 1 张。",
+    "tools": [
+      "手机摄影",
+      "Lightroom",
+      "Photoshop"
+    ],
+    "exhibitType": "gallery",
+    "gallery": [
+      {
+        "src": "./assets/projects/mobile-photography/landscape-01.jpg",
+        "caption": "风景 01"
+      },
+      {
+        "src": "./assets/projects/mobile-photography/landscape-02.jpg",
+        "caption": "风景 02"
+      },
+      {
+        "src": "./assets/projects/mobile-photography/landscape-03.jpg",
+        "caption": "风景 03"
+      },
+      {
+        "src": "./assets/projects/mobile-photography/landscape-04.jpg",
+        "caption": "风景 04"
+      },
+      {
+        "src": "./assets/projects/mobile-photography/landscape-05.jpg",
+        "caption": "风景 05"
+      },
+      {
+        "src": "./assets/projects/mobile-photography/portrait-01.jpg",
+        "caption": "人像 01"
+      },
+      {
+        "src": "./assets/projects/mobile-photography/animal-01.jpg",
+        "caption": "动物 01"
+      },
+      {
+        "src": "./assets/projects/mobile-photography/animal-02.jpg",
+        "caption": "动物 02"
+      },
+      {
+        "src": "./assets/projects/mobile-photography/animal-03.jpg",
+        "caption": "动物 03"
+      }
+    ]
+  }
+]
