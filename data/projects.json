@@ -12,13 +12,13 @@
     "featured": true,
     "featuredOrder": 1,
     "layoutSpan": "wide",
-    "cover": "./assets/projects/memory-repair-shop/hero-paper-shop.jpg",
-    "heroCaption": "奇幻世界设定 · 手工纸雕记忆修理铺",
-    "summary": "一部关于青春成长的 AIGC 动画短片：有些记忆看着碎了，其实正是它们陪我们走到今天。前三幕 29 张关键帧和提示词已定稿，正在做动态视频和配音后期。",
+    "cover": "./assets/projects/memory-repair-shop/cover-poster-v2.jpg",
+    "heroCaption": "《记忆修理铺》主视觉封面 · The Memory Repair Shop",
+    "summary": "一部关于青春成长的 AIGC 动画短片：有些记忆看着碎了，其实正是它们陪我们走到今天。前三幕 29 张关键帧已定稿，未剪辑配音初版动态视频已上线预览。",
     "background": "女主在雨天看到比赛落选、揉掉被老师红笔批注的设计稿，纸团滚进水坑后，她掉进了深蓝暖黄的手工纸雕世界——「记忆修理铺」。她想忘掉这段难堪的经历，但修理师帮她重新打开记忆瓶，里面藏着的其实是深夜教室里同伴递来热饮的温暖瞬间。",
     "role": "总策划、编剧分镜、双风格视觉设定、AI 关键帧与视频提示词制作",
     "process": "先做短片风格测试确定可控性，再把故事拆成 29 个镜头，锁定 4 张角色与店铺设定图，逐镜出图并整理成 MiniMax（海螺）和 Gemini 的视频提示词和配音表。",
-    "outcome": "已完成剧本、角色/场景设定、前三幕全部 29 张关键帧和 S01 测试镜头；动态视频、配音音效和第四幕正在推进中。",
+    "outcome": "已完成剧本、角色/场景设定、前三幕全部 29 张关键帧及未剪辑配音初版动态视频；精剪、配音音效与第四幕正在推进中。",
     "tools": [
       "MiniMax 生态",
       "Gemini 图像/视频",
@@ -26,10 +26,10 @@
     ],
     "exhibitType": "memory-repair-shop",
     "testVideo": {
-      "title": "S01 · 雨中校园动态测试片段",
-      "poster": "./assets/projects/aigc-motion/poster-s01-test.jpg",
-      "videoUrl": "./assets/media/memory-shop-s01-test.mp4",
-      "note": "现实世界第一镜的动态生成测试效果，点击可直接播放。"
+      "title": "《记忆修理铺》初版动态视频（未剪辑配音版）",
+      "poster": "./assets/projects/memory-repair-shop/cover-poster-v2.jpg",
+      "videoUrl": "./assets/media/web-memory-repair-shop-roughcut.mp4",
+      "note": "AI 视频生成初版动态预览（未精剪、未配音版本），点击可直接播放；精剪、配音音效与第四幕收尾仍在推进中。"
     },
     "dualWorlds": [
       {
@@ -113,8 +113,8 @@
         "state": "done"
       },
       {
-        "stage": "05 · 视频生成与配音",
-        "detail": "正在逐段生成动态画面、录配音和配乐",
+        "stage": "05 · 初版视频生成与配音",
+        "detail": "已产出未剪辑配音初版动态视频（上方可播放），正推进配音与配乐",
         "state": "in-progress"
       },
       {
