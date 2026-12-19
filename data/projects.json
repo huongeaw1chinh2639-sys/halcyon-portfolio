@@ -1589,5 +1589,52 @@
         "caption": "动物 03"
       }
     ]
+  },
+  {
+    "id": "scent-of-moods",
+    "index": "22",
+    "title": "情绪气味台",
+    "subtitle": "The Scent of Moods · 用时间、天气和心情调一瓶香",
+    "year": "2026.12",
+    "category": "ai-interactive",
+    "tier": "selected",
+    "status": "live",
+    "statusLabel": "已上线",
+    "featured": true,
+    "featuredOrder": 7,
+    "layoutSpan": "half",
+    "cover": "./assets/projects/scent-of-moods/cover.jpg",
+    "heroCaption": "情绪气味台 · 开场",
+    "summary": "如果今天有气味，会是什么味道？从 12 种情绪里挑一种，配上时间和天气，调一瓶香，撕下一张属于今天的气味卡。",
+    "background": "写日记时，最难的常常是说清自己此刻的心情。我想把这一步变成挑选香调的小游戏，让人从一个具体的时刻、一场雨或一束光开始记录。",
+    "role": "独立策划、界面与交互设计、Vibe Coding 开发和上线",
+    "process": "我把时间、天气和心情分别放在香水的前、中、后调。图鉴里，指针划过时，线稿会晕开水彩。选好配方后，用户可以撕下气味卡、换一枝花作底纹，再把它收进活页卡册。",
+    "outcome": "网站已上线。4 个时段、4 种天气和 12 种情绪可以组成 192 种搭配，收藏的气味卡保存在当前浏览器中。",
+    "tools": [
+      "OJO",
+      "Vibe Coding",
+      "JavaScript",
+      "GitHub Pages"
+    ],
+    "exhibitType": "gallery",
+    "liveUrl": "https://huongeaw1chinh2639-sys.github.io/scent-of-moods/?v=7",
+    "gallery": [
+      {
+        "src": "./assets/projects/scent-of-moods/cover.jpg",
+        "caption": "开场 · 今天的心情是什么气味？"
+      },
+      {
+        "src": "./assets/projects/scent-of-moods/moods.jpg",
+        "caption": "情绪图鉴 · 从线稿到水彩"
+      },
+      {
+        "src": "./assets/projects/scent-of-moods/blend.jpg",
+        "caption": "调香台 · 时间、天气和心情"
+      },
+      {
+        "src": "./assets/projects/scent-of-moods/card.jpg",
+        "caption": "气味卡 · 撕下并收藏"
+      }
+    ]
   }
 ]

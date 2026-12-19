@@ -1503,6 +1503,7 @@ export function renderProjectDetail(site, projects, project) {
 
             <h1 class="detail-title">${esc(project.title)}</h1>
             <p class="detail-subtitle">${esc(project.subtitle)}</p>
+            ${project.id === 'scent-of-moods' ? `<a class="btn-on-dark" style="margin-top:1rem" href="${esc(project.liveUrl)}" target="_blank" rel="noopener noreferrer">体验情绪气味台 ${externalIcon}</a>` : ''}
 
             <div class="cinema-tools-row">
               ${(project.tools || []).map((t) => `<span class="cinema-tool-pill">${esc(t)}</span>`).join('')}
